@@ -41,6 +41,7 @@ terraform_provider_maximum_versions:
 terraform:
   terraform:
     version: "1.3.4"
+    maximum_version: "1.17.3"
     date_deadline: "2024-12-30"
     release_api: "https://api.github.com/repos/hashicorp/terraform/releases"
   registry.terraform.io/chilicat/pkcs12:
