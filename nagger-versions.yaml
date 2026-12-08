@@ -38,6 +38,10 @@ terraform_provider_maximum_versions:
     version: "1.16.0"
   registry.terraform.io/paloaltonetworks/panos:
     version: "2.0.15"
+  registry.terraform.io/hashicorp/time:
+    version: "0.14.2"
+  registry.terraform.io/hashicorp/local:
+    version: "2.9.1"
 terraform:
   terraform:
     version: "1.3.4"
