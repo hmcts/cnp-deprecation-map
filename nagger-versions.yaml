@@ -614,7 +614,7 @@ terraform_modules:
 service_connections:
   "legacy-service-connection":
     identity_type: "ServicePrincipal"
-    date_deadline: "2026-12-03"
+    date_deadline: "2026-12-10"
     replacements:
       CNP:
         DCD-CFTAPPS-ITHC: DCD-CFTAPPS-ITHC-WIF
