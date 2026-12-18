@@ -52,6 +52,10 @@ terraform_provider_maximum_versions:
     version: "2.4.1"
   registry.terraform.io/hashicorp/http:
     version: "3.6.3"
+  registry.terraform.io/hashicorp/tls:
+    version: "4.4.2"
+  registry.terraform.io/hashicorp/template:
+    version: "2.2.0"
 terraform:
   terraform:
     version: "1.3.4"
@@ -583,6 +587,9 @@ nodejs:
       "24":
         version: "24.22.2"
         date_deadline: "2026-11-30"
+      "26":
+        version: "26.15.0"
+        date_deadline: "2026-12-17"
 npm:
   angular/core:
     version: "16"
@@ -616,7 +623,7 @@ terraform_modules:
 service_connections:
   "legacy-service-connection":
     identity_type: "ServicePrincipal"
-    date_deadline: "2026-12-10"
+    date_deadline: "2026-12-17"
     replacements:
       CNP:
         DCD-CFTAPPS-ITHC: DCD-CFTAPPS-ITHC-WIF
