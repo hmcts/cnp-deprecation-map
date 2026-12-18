@@ -588,7 +588,7 @@ nodejs:
         version: "24.22.2"
         date_deadline: "2026-11-30"
       "26":
-        version: "26.15.0"
+        version: "26.15.1"
         date_deadline: "2026-12-17"
 npm:
   angular/core:
